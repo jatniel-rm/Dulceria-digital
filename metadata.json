@@ -1,0 +1,6 @@
+{
+  "name": "Dulcería Liverpool Tlaxcala",
+  "description": "Catálogo virtual interactivo del departamento de dulcería para buscar, escanear y gestionar mercancía normal y a granel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
